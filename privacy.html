@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Pinload privacy policy</title>
+    <meta name="description" content="What Pinload stores, where it stays, and the one optional case where data leaves your phone." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#007e68" />
+    <link rel="canonical" href="https://pinloaded.com/privacy.html" />
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/assets/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="36" height="36" />Pinload</a>
+      <nav aria-label="Site">
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Pinload privacy policy</h1>
+      <p class="muted">Effective 9 December 2026. This covers the Pinload iPhone app, its Apple Watch app, the Pinload web app, and this website, pinloaded.com.</p>
+
+      <p><strong>In short:</strong> Pinload has no accounts, no server, no ads, no analytics and no tracking. Everything you record stays on your own devices. The developer never receives any of it. The only time your workout data leaves your phone is when you use the optional Coach with your own Anthropic key, after you have agreed to it.</p>
+
+      <h2>What Pinload stores, and where</h2>
+      <p>Your workouts, plans and programs, gyms, machine notes and photos, bodyweight, age and settings are stored on your iPhone (or, in the web app, in your browser). The Apple Watch app keeps a copy of today's workout so it can work away from your phone. None of it is sent to the developer.</p>
+      <p>You can export all of it as a backup file from Settings, and you decide where that file goes. Deleting the app deletes the data, with one exception: iOS keeps the Coach's API key in the iPhone's Keychain even after an app is deleted. To remove it, tap Remove key in Settings → Coach before deleting the app.</p>
+
+      <h2>Location</h2>
+      <p>When you start a workout, Pinload checks your location once to tell which of your saved gyms you are at. A gym's location is saved with that gym, on your phone. It is not tracked in the background and is never sent anywhere.</p>
+
+      <h2>Camera and photos</h2>
+      <p>Photos you take or pick of machines are stored on your phone. A photo is sent to Anthropic only if you use “What's this machine?”, described below.</p>
+
+      <h2>Apple Health</h2>
+      <p>With your permission, the Apple Watch app reads your heart rate and calories during a workout you track on it, and saves that workout to Apple Health. Health data stays on your devices. It is never shared with anyone, never sent to Anthropic, never used for advertising, and never stored in iCloud by Pinload.</p>
+
+      <h2>Purchases</h2>
+      <p>Pinload Pro is bought through Apple's App Store. Apple handles the payment under its own privacy policy. Pinload only learns from your device whether Pro is unlocked; it never sees your name, Apple Account or payment details.</p>
+
+      <h2>Coach (optional)</h2>
+      <p>Coach is powered by Claude, an AI model made by Anthropic. It is off until you add your own Anthropic API key and agree to what is sent. Your key is stored only on your device: in the app, in the iOS Keychain, which keeps it out of backups (a key saved by an early test build can stay in the app's own storage until the Keychain accepts it); in the web app, in your browser's own storage. When you use Coach, the app sends what that feature needs straight from your phone to Anthropic, under your key and your Anthropic account:</p>
+      <ul>
+        <li><strong>Coach chat:</strong> your messages, your program, the workout in progress, your last six workouts with their notes, suggested weights, your records and notes for the machine you ask about, the gym's name, and your bodyweight trend and age if you entered them.</li>
+        <li><strong>What's this machine?:</strong> the photo you take, and the app's list of exercises.</li>
+        <li><strong>Weekly read:</strong> totals the app has already worked out for this week and last week, your bodyweight trend, and your recent workouts with their notes, plus sleep and average heart rate from a watch export you imported or a Bluetooth sensor. Heart rate from Apple Health is never sent.</li>
+      </ul>
+      <p>Anthropic handles this data under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a> and API terms. Remove the key in Settings → Coach to stop it at any time.</p>
+
+      <h2>This website</h2>
+      <p>pinloaded.com has no cookies, analytics, trackers or forms. It is hosted on GitHub Pages, and GitHub may log visitors' IP addresses for security, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. If you email support, your email is used only to answer you.</p>
+
+      <h2>Children</h2>
+      <p>Pinload is not directed at children under 13 and does not knowingly collect personal information from them. The app itself collects nothing from anyone.</p>
+
+      <h2>Changes and contact</h2>
+      <p>If this policy changes, the new version will be posted here with a new date, and the app will ask again before it sends anything new to Anthropic. Questions: <a href="mailto:support@pinloaded.com">support@pinloaded.com</a>, or see <a href="/support.html">Pinload support</a>.</p>
+    </main>
+
+    <footer class="foot">
+      <span>© 2026 Pinload</span>
+      <a href="/">Home</a>
+      <a href="/support.html">Support</a>
+    </footer>
+  </body>
+</html>
