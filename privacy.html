@@ -8,7 +8,8 @@
     <title>Pinload privacy policy</title>
     <meta name="description" content="What Pinload stores, where it stays, and the one optional case where data leaves your phone." />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#007e68" />
+    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href="https://pinloaded.com/privacy.html" />
     <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
@@ -35,28 +36,30 @@
       <p>You can export all of it as a backup file from Settings, and you decide where that file goes. Deleting the app deletes the data, with one exception: iOS keeps the Coach's API key in the iPhone's Keychain even after an app is deleted. To remove it, tap Remove key in Settings → Coach before deleting the app.</p>
 
       <h2>Location</h2>
-      <p>When you start a workout, Pinload checks your location once to tell which of your saved gyms you are at. A gym's location is saved with that gym, on your phone. It is not tracked in the background and is never sent anywhere.</p>
+      <p>Pinload uses your location only while you are using it: when you save a gym with “Save, I’m here now” or “Update location to where I am now”, and once when you start a workout, to tell which of your saved gyms you are at. That position is saved with the gym or the workout, on your phone, and is included in backup files you export. Your location is never tracked in the background and never sent to Anthropic or the developer.</p>
 
       <h2>Camera and photos</h2>
-      <p>Photos you take or pick of machines are stored on your phone. A photo is sent to Anthropic only if you use “What's this machine?”, described below.</p>
+      <p>Photos you take or pick of machines are stored on your phone. They go into a backup file only if you tick “Include photos in the backup”. A photo is sent to Anthropic only if you use “What's this machine?”, described below.</p>
 
       <h2>Apple Health</h2>
-      <p>With your permission, the Apple Watch app reads your heart rate and calories during a workout you track on it, and saves that workout to Apple Health. Health data stays on your devices. It is never shared with anyone, never sent to Anthropic, never used for advertising, and never stored in iCloud by Pinload.</p>
+      <p>With your permission, the Apple Watch app reads your heart rate and calories during a workout you track on it, and saves that workout to Apple Health. With Pinload Pro, the iPhone app also asks for permission to save workouts to Apple Health, which iOS requires before it can open the watch app when you start a workout on your phone; it does not read any Health data.</p>
+      <p>Heart-rate readings from the watch are also saved with that workout in Pinload on your iPhone, so they are included in backup files you export; where you keep a backup is up to you. Otherwise Health data stays on your devices. It is never shared with anyone, never sent to Anthropic, never used for advertising, and never stored in iCloud by Pinload.</p>
 
       <h2>Purchases</h2>
       <p>Pinload Pro is bought through Apple's App Store. Apple handles the payment under its own privacy policy. Pinload only learns from your device whether Pro is unlocked; it never sees your name, Apple Account or payment details.</p>
 
       <h2>Coach (optional)</h2>
-      <p>Coach is powered by Claude, an AI model made by Anthropic. It is off until you add your own Anthropic API key and agree to what is sent. Your key is stored only on your device: in the app, in the iOS Keychain, which keeps it out of backups (a key saved by an early test build can stay in the app's own storage until the Keychain accepts it); in the web app, in your browser's own storage. When you use Coach, the app sends what that feature needs straight from your phone to Anthropic, under your key and your Anthropic account:</p>
+      <p>Coach is powered by Claude, an AI model made by Anthropic. It is off until you add your own Anthropic API key and agree to what is sent. Your key is stored only on your device: in the app, in the iOS Keychain on this iPhone only, so it never syncs to iCloud, is never in a Pinload backup file, and doesn't move to a new phone (a key saved by an early test build can stay in the app's own storage until the Keychain accepts it); in the web app, in your browser's own storage. When you use Coach, the app sends what that feature needs straight from your phone to Anthropic, under your key and your Anthropic account:</p>
       <ul>
         <li><strong>Coach chat:</strong> your messages, your program, the workout in progress, your last six workouts with their notes, suggested weights, your records and notes for the machine you ask about, the gym's name, and your bodyweight trend and age if you entered them.</li>
-        <li><strong>What's this machine?:</strong> the photo you take, and the app's list of exercises.</li>
-        <li><strong>Weekly read:</strong> totals the app has already worked out for this week and last week, your bodyweight trend, and your recent workouts with their notes, plus sleep and average heart rate from a watch export you imported or a Bluetooth sensor. Heart rate from Apple Health is never sent.</li>
+        <li><strong>What's this machine?</strong> (Machines → “Not sure what a machine is?”): the photo you take, and the app's list of exercises.</li>
+        <li><strong>Weekly read</strong> (Progress → “Coach’s read”): totals the app has already worked out for this week and last week, your bodyweight trend, and your recent workouts with their notes, plus sleep and average heart rate from a watch export you imported or a Bluetooth sensor. Heart rate from Apple Health is never sent.</li>
       </ul>
       <p>Anthropic handles this data under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a> and API terms. Remove the key in Settings → Coach to stop it at any time.</p>
 
       <h2>This website</h2>
       <p>pinloaded.com has no cookies, analytics, trackers or forms. It is hosted on GitHub Pages, and GitHub may log visitors' IP addresses for security, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. If you email support, your email is used only to answer you.</p>
+      <p>The Pinload web app, where it is offered, is also a static site on GitHub Pages with no cookies, analytics or trackers. It keeps your data in your browser's own storage on your device.</p>
 
       <h2>Children</h2>
       <p>Pinload is not directed at children under 13 and does not knowingly collect personal information from them. The app itself collects nothing from anyone.</p>
