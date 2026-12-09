@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <!-- Pinload: a weight stack with the selector pin in it. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D2220"/><stop offset="1" stop-color="#0B0D0C"/></linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE2DE"/></linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="40" fill="url(#bg)"/>
+  <rect x="84" y="22" width="12" height="16" rx="4" fill="#F3F5F3" opacity=".35"/>
+  <g fill="url(#plate)">
+    <rect x="40" y="40" width="88" height="18" rx="6" opacity=".38"/>
+    <rect x="40" y="63" width="88" height="18" rx="6"/>
+    <rect x="40" y="86" width="88" height="18" rx="6"/>
+    <rect x="40" y="109" width="88" height="18" rx="6"/>
+    <rect x="40" y="132" width="88" height="18" rx="6"/>
+  </g>
+  <rect x="84" y="69" width="62" height="6" rx="3" fill="#FF453A"/>
+  <circle cx="146" cy="72" r="13" fill="#FF453A"/>
+  <circle cx="146" cy="72" r="4.5" fill="#B3221A" opacity=".55"/>
+</svg>

@@ -1,0 +1,119 @@
+/* Pinload public pages: the app's jade accent on iOS grouped surfaces. */
+
+:root {
+  color-scheme: light dark;
+  --paper: #f2f2f7;
+  --surface: #ffffff;
+  --ink: #0f1211;
+  --ink-2: #545b57;
+  --line: rgba(60, 60, 67, 0.16);
+  --brand: #007e68;
+  --brand-ink: #00513f;
+  --pin: #e5352b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #000000;
+    --surface: #1c1c1e;
+    --ink: #f3f5f3;
+    --ink-2: rgba(222, 229, 225, 0.72);
+    --line: rgba(84, 84, 88, 0.6);
+    --brand: #2bd4b4;
+    --brand-ink: #8ef0dc;
+    --pin: #ff453a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+a { color: var(--brand); text-underline-offset: 0.15em; }
+a:hover { color: var(--brand-ink); }
+a:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; border-radius: 4px; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--surface); padding: 0.5rem 0.75rem; border-radius: 8px; z-index: 1; }
+
+.top {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.top nav { display: flex; gap: 1.1rem; font-size: 0.95rem; }
+.top nav a { text-decoration: none; color: var(--ink-2); }
+.top nav a:hover, .top nav a[aria-current="page"] { color: var(--ink); }
+
+main {
+  max-width: 44rem;
+  margin: 1.25rem auto 0;
+  padding: 2rem 1.5rem 2.5rem;
+  background: var(--surface);
+  border-radius: 20px;
+}
+@media (max-width: 46rem) {
+  main { border-radius: 0; margin-top: 1rem; }
+}
+
+h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 0.4rem; letter-spacing: -0.01em; }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+p, ul { margin: 0 0 1rem; }
+li { margin-bottom: 0.5rem; }
+.muted { color: var(--ink-2); }
+.lede { font-size: 1.2rem; color: var(--ink-2); margin-bottom: 1.5rem; }
+
+.hero { text-align: center; padding-top: 1rem; }
+.hero img { width: 112px; height: 112px; border-radius: 26px; margin-bottom: 1rem; }
+.badge {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--brand) 14%, transparent);
+  color: var(--brand-ink);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.features { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 0.75rem; }
+.features li {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.features strong { display: block; }
+
+.foot {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  font-size: 0.9rem;
+  color: var(--ink-2);
+  display: flex;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+}
+.foot a { color: var(--ink-2); }
