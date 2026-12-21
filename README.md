@@ -7,6 +7,7 @@ The public pages for Pinload, served by GitHub Pages at <https://pinloaded.com>.
 | `index.html` | https://pinloaded.com/ | Home page / App Store marketing URL |
 | `privacy.html` | https://pinloaded.com/privacy.html | App Store Privacy Policy URL (the app needs an in-app link to it too, guideline 5.1.1(i)) |
 | `support.html` | https://pinloaded.com/support.html | App Store Support URL |
+| `programs/v1.json` | https://pinloaded.com/programs/v1.json | The workout programs the app downloads between app updates. Built by `node tools/build-catalog.mjs` in the app's repo; copy it here, never edit it by hand (app repo `docs/program-updates.md`) |
 
 Plain HTML and one stylesheet (`assets/site.css`). No build step, no scripts,
 no cookies, no analytics. `CNAME` holds the custom domain; `.nojekyll` makes
